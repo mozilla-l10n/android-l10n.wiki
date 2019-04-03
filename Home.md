@@ -10,7 +10,7 @@ L10n Fenix docs
 Fenix Planning
 --------------
 
--   [Fenix Planning] https://docs.google.com/spreadsheets/d/10-hHhVGwJz7kfeGjRfStHFIxpVYBnHkf9IGJcQStwRc/edit#gid=0
+-   [Fenix Planning](https://docs.google.com/spreadsheets/d/10-hHhVGwJz7kfeGjRfStHFIxpVYBnHkf9IGJcQStwRc/edit#gid=0)
 
 -   [Fenix Teams / Org](https://docs.google.com/presentation/d/1Lpx21lQzcw6KWy4U823-u-9mx3BFe94NIEq-47xJNIQ/edit#slide=id.g4deebfe34c_0_2616) we interact with (check out slides 19-24)
 
@@ -51,7 +51,8 @@ Android Projects and Timelines
 Fenix
 -----
 
--   Release schedule
+-   [Sprint Calendar](https://docs.google.com/spreadsheets/d/10-hHhVGwJz7kfeGjRfStHFIxpVYBnHkf9IGJcQStwRc/edit#gid=1718251420)
+-   [MVP Timeline](https://docs.google.com/spreadsheets/d/10-hHhVGwJz7kfeGjRfStHFIxpVYBnHkf9IGJcQStwRc/edit#gid=0)
 
 A-C
 ---
