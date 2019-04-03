@@ -4,7 +4,8 @@ General Resources
 L10n Fenix docs
 ---------------
 
--   [Cross-product Android l10n repo (draft)](https://docs.google.com/document/d/19ntAPd5fdm7jaUhf-XHe4qFy3L0rn4Bb5WAR2jiAYdQ/edit#heading=h.wc40dmqfulog)
+-   [Continuous Localization Setup Process for Android](https://mana.mozilla.org/wiki/display/FIREFOX/Continuous+Localization+Setup+Process+for+Android)
+-   [Cross-product Android l10n repo](https://docs.google.com/document/d/19ntAPd5fdm7jaUhf-XHe4qFy3L0rn4Bb5WAR2jiAYdQ/edit#heading=h.wc40dmqfulog)
 
 Fenix Planning
 --------------
