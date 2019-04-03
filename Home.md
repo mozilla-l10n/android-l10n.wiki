@@ -1,1 +1,77 @@
-Welcome to the android-l10n wiki!
+General Resources
+=================
+
+L10n Fenix docs
+---------------
+
+-   [Cross-product Android l10n repo (draft)](https://docs.google.com/document/d/19ntAPd5fdm7jaUhf-XHe4qFy3L0rn4Bb5WAR2jiAYdQ/edit#heading=h.wc40dmqfulog)
+
+Fenix Planning
+--------------
+
+-   [Fenix Teams / Org](https://docs.google.com/presentation/d/1Lpx21lQzcw6KWy4U823-u-9mx3BFe94NIEq-47xJNIQ/edit#slide=id.g4deebfe34c_0_2616) we interact with (check out slides 19-24)
+
+-   [High-level Milestones](https://docs.google.com/spreadsheets/d/1D1QmOlRdODZAI_Omq2a9i2wjm93Am3iFrD3w90S4q1I/edit?usp=sharing)
+
+-   [Upcoming Milestones](https://docs.google.com/spreadsheets/d/1D1QmOlRdODZAI_Omq2a9i2wjm93Am3iFrD3w90S4q1I/edit#gid=30063291)
+
+-   [Fenix Cross-functional Planning Meeting Notes](https://docs.google.com/document/d/1rvdmqiRL3gNRSuvWMyJfNLzKXJ4k-iTveM_t1Blc79M/edit#)
+
+-   [Fenix Program Calendar](https://calendar.google.com/calendar?cid=bW96aWxsYS5jb21famd1NGs4aTg2bWxuMjEybHBvYnZkaTRydm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+
+-  [l10n GitHub project](https://github.com/mozilla-l10n/android-l10n/projects/1)
+
+Fenix communication
+-------------------
+
+-   Slack:
+
+-   #fenix (all moco/mofo + NDA)
+
+-   #reference-browser
+
+-   #fenix-core-private (core project team and collaborating partners)
+
+-   #fenix-leadership-pvt (core project leads)
+
+-   #Fenix-Stakeholder-pvt (executive sponsors and key stakeholders)
+
+-   Vidyo: Fenix
+
+-   Mana: wip
+
+-   [Email Distribution Lists](https://docs.google.com/document/d/1rvdmqiRL3gNRSuvWMyJfNLzKXJ4k-iTveM_t1Blc79M/edit#heading=h.er4g88lkgxp8) (scroll down)
+
+Android Projects and Timelines
+==============================
+
+Fenix
+-----
+
+-   Release schedule
+
+A-C
+---
+
+Amazon Firefox TV
+-----------------
+
+Amazon Firefox Echo Show
+------------------------
+
+Firefox Reality
+---------------
+
+Lockbox Android
+---------------
+
+Firefox Lite (?)
+----------------
+
+-   [Release schedule](https://github.com/mozilla-tw/FirefoxLite/wiki/Release-Schedule)
+
+(ScreenshotsGo)
+---------------
+
+-   [Release schedule](https://github.com/mozilla-tw/ScreenshotGo/wiki/Sprint-Calendar)
+
