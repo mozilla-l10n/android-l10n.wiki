@@ -20,7 +20,7 @@ Fenix Planning
 
 -   [Fenix Program Calendar](https://calendar.google.com/calendar?cid=bW96aWxsYS5jb21famd1NGs4aTg2bWxuMjEybHBvYnZkaTRydm9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
--  [l10n GitHub project](https://github.com/mozilla-l10n/android-l10n/projects/1)
+-  [Android-l10n GitHub Project Board](https://github.com/mozilla-l10n/android-l10n/projects/1)
 
 Fenix communication
 -------------------
