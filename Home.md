@@ -27,7 +27,7 @@ Fenix Planning
 Fenix communication
 -------------------
 
--   Slack:
+Slack:
 
 -   #fenix (all moco/mofo + NDA)
 
@@ -39,13 +39,11 @@ Fenix communication
 
 -   #Fenix-Stakeholder-pvt (executive sponsors and key stakeholders)
 
--   Vidyo: Fenix
-
--   Mana: wip
+Vidyo: Fenix
 
 -   [Email Distribution Lists](https://docs.google.com/document/d/1rvdmqiRL3gNRSuvWMyJfNLzKXJ4k-iTveM_t1Blc79M/edit#heading=h.er4g88lkgxp8) (scroll down)
 
-Android Projects and Timelines
+Android Projects: Timelines / Release Cadence
 ==============================
 
 Fenix
@@ -53,15 +51,22 @@ Fenix
 
 -   [Sprint Calendar](https://docs.google.com/spreadsheets/d/10-hHhVGwJz7kfeGjRfStHFIxpVYBnHkf9IGJcQStwRc/edit#gid=1718251420)
 -   [MVP Timeline](https://docs.google.com/spreadsheets/d/10-hHhVGwJz7kfeGjRfStHFIxpVYBnHkf9IGJcQStwRc/edit#gid=0)
+-   Post-MVP cadence: every 4 weeks (TBD!)
 
 A-C
 ---
+-   Release cadence: each week (every Tuesday)
+-   [Changelog](https://mozac.org/changelog/)
 
 Amazon Firefox TV
 -----------------
 
+-   Release cadence: every two weeks
+
 Amazon Firefox Echo Show
 ------------------------
+
+-   No release cadence. Generally releases less often than FxTV
 
 Firefox Reality
 ---------------
@@ -69,13 +74,4 @@ Firefox Reality
 Lockbox Android
 ---------------
 
-Firefox Lite (?)
-----------------
-
--   [Release schedule](https://github.com/mozilla-tw/FirefoxLite/wiki/Release-Schedule)
-
-(ScreenshotsGo)
----------------
-
--   [Release schedule](https://github.com/mozilla-tw/ScreenshotGo/wiki/Sprint-Calendar)
 
