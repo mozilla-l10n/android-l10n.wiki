@@ -61,7 +61,7 @@ A-C
 Amazon Firefox TV
 -----------------
 
--   Release cadence: every two weeks
+-   Release cadence: every two weeks (on Monday)
 
 Amazon Firefox Echo Show
 ------------------------
