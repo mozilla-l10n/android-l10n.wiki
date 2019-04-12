@@ -70,6 +70,7 @@ Amazon Firefox Echo Show
 
 Firefox Reality
 ---------------
+-   6-week release cadence with a tick/tock kind of strategy (fixes on the ‘tick’, features on the ‘tock’)
 
 Lockbox Android
 ---------------
