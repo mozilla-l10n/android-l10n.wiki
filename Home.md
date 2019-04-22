@@ -74,5 +74,5 @@ Firefox Reality
 
 Lockbox Android
 ---------------
-
+-   Release cadence: every two weeks
 
